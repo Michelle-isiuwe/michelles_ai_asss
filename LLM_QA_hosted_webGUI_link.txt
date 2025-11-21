@@ -1,0 +1,5 @@
+Name: OTITOCHUKWU ISIUWE
+Matric number: YOUR_MATRIC_NUMBER_HERE
+Live URL of hosted application: 
+GitHub repository link: 
+Project spec path (local): /mnt/data/CSC431_ZOF_Project_Specification v2.docx
